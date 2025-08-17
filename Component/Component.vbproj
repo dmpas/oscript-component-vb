@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>Component</RootNamespace>
+    <TargetFramework>net6.0</TargetFramework>
+	<AssemblyName>1script_Component</AssemblyName>
+	<GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OneScript" Version="2.0.0-rc.8" />
+    <PackageReference Include="OneScript.CoreLib" Version="2.0.0-rc.8" />
+    <PackageReference Include="OneScript.StandardLibrary" Version="2.0.0-rc.8" />
+  </ItemGroup>
+
+</Project>
