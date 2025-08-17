@@ -1,4 +1,8 @@
-﻿Imports OneScript.Compilation
+﻿' This Source Code Form is subject to the terms of the 
+' Mozilla Public License, v.2.0. If a copy of the MPL 
+' was not distributed with this file, You can obtain one 
+' at http://mozilla.org/MPL/2.0/.
+Imports OneScript.Compilation
 Imports OneScript.Contexts
 Imports OneScript.Execution
 Imports OneScript.Sources
