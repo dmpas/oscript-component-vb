@@ -1,4 +1,4 @@
-' This Source Code Form is subject to the terms of the 
+п»ї' This Source Code Form is subject to the terms of the 
 ' Mozilla Public License, v.2.0. If a copy of the MPL 
 ' was not distributed with this file, You can obtain one 
 ' at http://mozilla.org/MPL/2.0/.
@@ -10,9 +10,9 @@ Imports ScriptEngine.Machine
 Imports ScriptEngine.Machine.Contexts
 
 ''' <summary>
-''' Определяет объект слагаемого в многочлене
+''' РћРїСЂРµРґРµР»СЏРµС‚ РѕР±СЉРµРєС‚ СЃР»Р°РіР°РµРјРѕРіРѕ РІ РјРЅРѕРіРѕС‡Р»РµРЅРµ
 ''' </summary>
-<ContextClass("ЭлементВычисления")>
+<ContextClass("Р­Р»РµРјРµРЅС‚Р’С‹С‡РёСЃР»РµРЅРёСЏ")>
 Public Class CalcItem : Inherits AutoContext(Of CalcItem)
 
     Public Sub New(Value As Decimal)
@@ -20,9 +20,9 @@ Public Class CalcItem : Inherits AutoContext(Of CalcItem)
     End Sub
 
     ''' <summary>
-    ''' Значение элемента. Число
+    ''' Р—РЅР°С‡РµРЅРёРµ СЌР»РµРјРµРЅС‚Р°. Р§РёСЃР»Рѕ
     ''' </summary>
-    <ContextProperty("Значение")>
+    <ContextProperty("Р—РЅР°С‡РµРЅРёРµ")>
     Public ReadOnly Property Value As Decimal
 
     Public Overrides Function ToString(process As IBslProcess) As String
@@ -30,14 +30,14 @@ Public Class CalcItem : Inherits AutoContext(Of CalcItem)
     End Function
 
     Public Overrides Function ToString() As String
-        Return String.Format("[Слагаемое: Значение={0}]", Value)
+        Return String.Format("[РЎР»Р°РіР°РµРјРѕРµ: Р—РЅР°С‡РµРЅРёРµ={0}]", Value)
     End Function
 
     ''' <summary>
-    ''' По значению.
+    ''' РџРѕ Р·РЅР°С‡РµРЅРёСЋ.
     ''' </summary>
-    ''' <param name="value">Значение элемента. Число</param>
-    ''' <returns>ЭлементВычисления</returns>
+    ''' <param name="value">Р—РЅР°С‡РµРЅРёРµ СЌР»РµРјРµРЅС‚Р°. Р§РёСЃР»Рѕ</param>
+    ''' <returns>Р­Р»РµРјРµРЅС‚Р’С‹С‡РёСЃР»РµРЅРёСЏ</returns>
     ''' <exception cref="RuntimeException"></exception>
     <ScriptConstructor>
     Public Shared Function Constructor(ByVal Value As IValue) As CalcItem
